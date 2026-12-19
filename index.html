@@ -26,9 +26,6 @@
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
   <link rel="manifest" href="assets/site.webmanifest">
 
-  <!-- Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
-
   <!-- Force HTTPS -->
   <script>
     if (location.protocol !== 'https:') {
@@ -45,7 +42,7 @@
     body {
       margin: 0;
       background-color: #f9f9f9;
-      font-family: 'Inter', sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       display: flex;
       flex-direction: column;
     }
@@ -63,10 +60,14 @@
       color: #777;
       text-align: left;
     }
+
+    .footer a {
+      color: inherit;
+    }
   </style>
 </head>
 <body>
-  <div class="header">limatos.com</div>
-  <div class="footer">Limatos Invest BV · Registered office: Gebroeders Van Eyckstraat 2 box 603, 9000 Ghent, Belgium · Company number 1030.576.302 · RPR Gent, afdeling Gent · info@limatos.com</div>
+  <div class="header">Limatos</div>
+  <div class="footer">Limatos Invest BV · Registered office: Gebroeders Van Eyckstraat 2 box 603, 9000 Ghent, Belgium · Company number 1030.576.302 · RPR Gent, afdeling Gent · <a href="mailto:info@limatos.com">info@limatos.com</a></div>
 </body>
 </html>
